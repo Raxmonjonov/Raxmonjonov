@@ -29,14 +29,3 @@ I am passionate about technology and programming, with a keen interest in severa
 ## 🚀 Featured Project
 
 **[Flux](https://github.com/Raxmonjonov/Flux)** — a voice AI tutor that prepares students for the world's Top 300 universities, fully in Uzbek. Built with Next.js, TypeScript, PostgreSQL/Prisma and the Gemini API.
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raxmonjonov&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raxmonjonov&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Raxmonjonov&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
