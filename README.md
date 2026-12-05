@@ -18,7 +18,7 @@ I am passionate about technology and programming, with a keen interest in severa
 ## 🛠 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,docker,linux,js,ts,react,nextjs,tailwind,git&perline=12" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,docker,linux,js,ts,react,git&perline=10" alt="Tech stack" />
 </p>
 
 ## 🚀 Featured Project
