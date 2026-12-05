@@ -1,11 +1,6 @@
 <h1 align="center">👋 Hi, I'm Dilshodbek Raxmonjonov</h1>
 <h3 align="center">Welcome to my GitHub account! :)</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Raxmonjonov&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <a href="https://github.com/Raxmonjonov?tab=followers"><img src="https://img.shields.io/github/followers/Raxmonjonov?label=Followers&style=social" alt="GitHub followers" /></a>
-</p>
-
 ---
 
 ## About Me
